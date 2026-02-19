@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="g" x1="10" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#68E0FF"/>
+      <stop offset="0.55" stop-color="#5B7CFF"/>
+      <stop offset="1" stop-color="#FF5B7D"/>
+    </linearGradient>
+    <filter id="s" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <g filter="url(#s)">
+    <path d="M32 6c14.36 0 26 11.64 26 26S46.36 58 32 58 6 46.36 6 32 17.64 6 32 6Z" stroke="url(#g)" stroke-width="4"/>
+    <path d="M32 14c9.94 0 18 8.06 18 18s-8.06 18-18 18-18-8.06-18-18 8.06-18 18-18Z" stroke="rgba(232,238,252,0.55)" stroke-width="2"/>
+    <path d="M32 22c5.52 0 10 4.48 10 10s-4.48 10-10 10-10-4.48-10-10 4.48-10 10-10Z" fill="rgba(255,255,255,0.06)" stroke="rgba(232,238,252,0.28)" stroke-width="2"/>
+    <path d="M32 10v10M32 44v10M10 32h10M44 32h10" stroke="rgba(232,238,252,0.35)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="2.6" fill="url(#g)"/>
+  </g>
+</svg>
